@@ -1,1 +1,7 @@
-![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/Sequence%20diagram.PNG)![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/class%20diagram.PNG)![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/Architecture%20diagram.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/Architecture%20diagram.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/class%20diagram.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/UML%20diagram/Sequence%20diagram.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/Wireframes/wireframe-1.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/Wireframes/wireframe-2.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/Wireframes/wireframe-3.PNG)
+![](https://github.com/harshasaranam/ASE_FINAL/blob/master/Documentation/Wireframes/wireframe-4.PNG)
