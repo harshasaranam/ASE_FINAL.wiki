@@ -1,6 +1,6 @@
-                                  ASE Project 
+                                                  ASE Project 
                       
-                                             # UMKC-HALL RESERVATION 
+                                             # **UMKC-HALL RESERVATION **
 
 
 ## **Motivation:**
@@ -10,7 +10,6 @@ to consult required authorities for availability of rooms regularly to reserve r
 application provides a better solution to book their room from their mobile which makes user
 conveniently in reserving room
 
-# UMKC-HALL RESERVATION 
 
 ## **Significance:**
 This application provides with seating capacity and pictures of the room before reserving
