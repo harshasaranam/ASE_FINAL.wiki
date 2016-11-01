@@ -20,13 +20,13 @@ the room. On acceptance, the user will book the room.
 To facilitate better room reservation system for students to held their meetings and
 events using their ANDROID gadgets which provides with good UI
 ## **System Features:**
- Scheduling appointments with respective authorities.
- Can reserve the room with selected start and end timings.
- Confirmation through mail or message.
- User have different functionalities based on their designations i.e., students, faculties and
-room allotment staff.
- Users can cancel their reserved rooms.
- Users get notified reservation status if there were any changes.
- Rescheduling can be done.
- Layouts available.
- Users can review back based on their satisfaction level.
+*  Scheduling appointments with respective authorities.
+*  Can reserve the room with selected start and end timings.
+*  Confirmation through mail or message.
+*  User have different functionalities based on their designations i.e., students, faculties and
+   room allotment staff.
+*  Users can cancel their reserved rooms.
+*  Users get notified reservation status if there were any changes.
+*  Rescheduling can be done.
+*  Layouts available.
+*  Users can review back based on their satisfaction level.
